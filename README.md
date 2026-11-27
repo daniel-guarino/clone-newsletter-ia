@@ -10,6 +10,17 @@ Automatizar a curadoria, escrita e envio de uma newsletter usando IA.
 
 🚧 Em desenvolvimento.
 
+## Como rodar
+
+Precisa do Node.js 20 ou mais recente.
+
+```bash
+npm install
+npm run dev
+```
+
+Depois abra http://localhost:3000.
+
 ## Ferramentas para agentes
 
 O projeto inclui o MCP [Chrome DevTools](https://github.com/ChromeDevTools/chrome-devtools-mcp), configurado em `.mcp.json`. Com ele, o Claude Code consegue abrir páginas, inspecionar o DOM, ler o console e a rede, tirar screenshots e medir performance.
