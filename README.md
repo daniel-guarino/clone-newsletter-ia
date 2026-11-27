@@ -18,3 +18,5 @@ O projeto inclui o MCP [Chrome DevTools](https://github.com/ChromeDevTools/chrom
 - **Na nuvem:** usa o Chromium do ambiente, em modo headless.
 
 Ao abrir o projeto pela primeira vez, o Claude Code pede para aprovar o servidor `chrome-devtools`.
+
+O projeto também inclui a skill [`vercel-react-best-practices`](https://github.com/vercel-labs/agent-skills), em `.claude/skills/`. Ela traz 70 regras de performance de React e Next.js, mantidas pela Vercel, que o Claude Code segue ao escrever ou revisar código React.
